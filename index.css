@@ -326,3 +326,39 @@ body {
   transform: scale(1.15);
   transition: 0.2s;
 }
+#inside-section5 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+
+.card3 {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+
+  transition: transform 0.3s ease;
+}
+
+
+.card3:hover {
+  transform: translateY(-8px);
+}
+
+
+.icon2 {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 10px;
+}
+
+
+.request,
+.package2,
+.truck2,
+.security2 {
+  filter: invert(34%) sepia(98%) saturate(4000%) hue-rotate(200deg);
+}
